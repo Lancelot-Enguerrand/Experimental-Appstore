@@ -1,6 +1,6 @@
 services:
   ctfreak:
-    image: 'jypsoftware/ctfreak:1.43.0'
+    image: 'jypsoftware/ctfreak:1.44.0'
     volumes:
       - '${APP_DATA_DIR}/data/data:/data'
     environment:
