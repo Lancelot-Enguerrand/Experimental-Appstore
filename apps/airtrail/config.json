@@ -6,8 +6,8 @@
   "dynamic_config": true,
   "port": 15411,
   "id": "airtrail",
-  "tipi_version": 6,
-  "version": "v3.14.0",
+  "tipi_version": 7,
+  "version": "v3.15.0",
   "categories": [
     "data"
   ],
@@ -30,6 +30,6 @@
     "amd64"
   ],
   "created_at": 1783753451999,
-  "updated_at": 1793585878538,
+  "updated_at": 1797214874664,
   "min_tipi_version": "4.5.0"
 }
