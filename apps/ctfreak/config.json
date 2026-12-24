@@ -6,8 +6,8 @@
   "dynamic_config": true,
   "port": 6700,
   "id": "ctfreak",
-  "tipi_version": 25,
-  "version": "1.45.0",
+  "tipi_version": 26,
+  "version": "1.46.0",
   "categories": [
     "utilities"
   ],
@@ -21,6 +21,6 @@
     "amd64"
   ],
   "created_at": 1748368269955,
-  "updated_at": 1797301234854,
+  "updated_at": 1798078534641,
   "min_tipi_version": "4.5.0"
 }
